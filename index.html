@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>區塊鏈與供應鏈革新 - 核心專案簡報與趨勢分析</title>
+  
+  <!-- Premium Fonts: Outfit for numbers/display, Playfair Display for headings, Noto Sans TC for Chinese -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700;900&family=Outfit:wght@300;400;600;800;900&family=Playfair+Display:ital,wght@0,600;0,800;1,600&display=swap" rel="stylesheet">
+  
+  <!-- FontAwesome Icons for Luxury Interface -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Chart.js for High-End Visualizations -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  
+  <link rel="stylesheet" href="index.css">
+</head>
+<body class="gold-luxury-theme">
+  
+  <!-- Page Luxury Preloader -->
+  <div class="loader-wrapper" id="page-loader">
+    <div class="loader-content">
+      <div class="loader-gold-ring">
+        <div class="ring-inner"></div>
+        <div class="blockchain-cube">⛓️</div>
+      </div>
+      <h2 class="loader-title">GOLDEN CHAIN</h2>
+      <p class="loader-subtitle">正在加載區塊鏈與供應鏈核心簡報...</p>
+      <div class="loader-progress-container">
+        <div class="loader-progress-bar"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="app-container">
+    
+    <!-- Sidebar Navigation - Golden Luxury Style -->
+    <aside class="sidebar">
+      <div class="sidebar-header">
+        <div class="logo-area">
+          <div class="gold-shield-icon">
+            <i class="fa-solid fa-cubes-stacked"></i>
+          </div>
+          <div class="logo-text">
+            <h1 class="logo-title">GOLDEN CHAIN</h1>
+            <p class="logo-sub">BLOCKCHAIN SUPPLY CHAIN</p>
+          </div>
+        </div>
+      </div>
+      
+      <nav class="nav-menu">
+        <button class="nav-item active" data-target="pane-overview">
+          <span class="nav-icon"><i class="fa-solid fa-chart-line"></i></span>
+          <span class="nav-label">首頁概覽 Overview</span>
+        </button>
+        <button class="nav-item" data-target="pane-presenter">
+          <span class="nav-icon"><i class="fa-solid fa-file-powerpoint"></i></span>
+          <span class="nav-label">簡報展示 PPTX Viewer</span>
+        </button>
+        <button class="nav-item" data-target="pane-trends">
+          <span class="nav-icon"><i class="fa-solid fa-square-poll-vertical"></i></span>
+          <span class="nav-label">趨勢數據 Dashboard</span>
+        </button>
+        <button class="nav-item" data-target="pane-videos">
+          <span class="nav-icon"><i class="fa-solid fa-circle-play"></i></span>
+          <span class="nav-label">影音研討 Video Hub</span>
+        </button>
+        <button class="nav-item" data-target="pane-downloads">
+          <span class="nav-icon"><i class="fa-solid fa-circle-down"></i></span>
+          <span class="nav-label">資源下載 Downloads</span>
+        </button>
+      </nav>
+      
+      <div class="sidebar-footer">
+        <div class="collab-box">
+          <div class="collab-badge">2026 核心專題</div>
+          <span class="collab-author">區塊鏈與供應鏈研究小組</span>
+          <span class="collab-academic">流通科技與管理系專案</span>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Content Panel Area -->
+    <main class="main-content">
+      
+      <!-- Top Dynamic Header -->
+      <header class="top-bar">
+        <div class="header-left">
+          <button class="menu-toggle-btn" id="mobile-menu-btn">
+            <i class="fa-solid fa-bars"></i>
+          </button>
+          <div class="topic-indicator">
+            <span class="topic-dot"></span>
+            <span class="topic-text" id="current-pane-title">首頁概覽 Overview</span>
+          </div>
+        </div>
+        
+        <div class="header-right">
+          <div class="node-status-pill">
+            <span class="pulse-ring"></span>
+            <span class="node-label"><i class="fa-solid fa-server"></i> 區塊鏈節點連線中 (12 Nodes Active)</span>
+          </div>
+        </div>
+      </header>
+
+      <!-- Scrollable Window containing the panes -->
+      <div class="panes-container">
+        
+        <!-- PANE 0: Overview (Hero landing) -->
+        <section class="pane active" id="pane-overview">
+          <div class="hero-section">
+            <div class="hero-text-block">
+              <div class="luxury-badge"><i class="fa-solid fa-star"></i> 區塊鏈與供應鏈革新專案</div>
+              <h1 class="hero-headline">
+                從「黑盒」到<br>
+                <span class="gold-gradient-text">「玻璃盒」的信任革命</span>
+              </h1>
+              <p class="hero-para">
+                當傳統物流因「資訊孤島」與「長鞭效應」面臨瓶頸，我們導入區塊鏈技術，透過<strong>分散式帳本</strong>與<strong>不可竄改性</strong>，為全球供應鏈建立數位信任與自動化合約流程。
+              </p>
+              
+              <div class="hero-stats-grid">
+                <div class="stat-card">
+                  <span class="stat-num" id="stat-speed">2.2s</span>
+                  <span class="stat-label">Walmart 芒果溯源速度 (傳統需6天)</span>
+                </div>
+                <div class="stat-card">
+                  <span class="stat-num" id="stat-cost">-20%</span>
+                  <span class="stat-label">TradeLens 國際運營成本降低</span>
+                </div>
+                <div class="stat-card">
+                  <span class="stat-num" id="stat-paper">100%</span>
+                  <span class="stat-label">提單與貿易合同無紙化率</span>
+                </div>
+              </div>
+              
+              <div class="cta-actions">
+                <button class="gold-btn btn-primary-gold" id="start-presentation-btn">
+                  <span>進入簡報導覽</span> <i class="fa-solid fa-arrow-right"></i>
+                </button>
+                <button class="gold-btn btn-secondary-gold nav-trigger" data-target="pane-trends">
+                  <span>查看市場趨勢</span> <i class="fa-solid fa-chart-column"></i>
+                </button>
+              </div>
+            </div>
+            
+            <div class="hero-visual-block">
+              <div class="premium-box-frame">
+                <div class="glass-shield">
+                  <i class="fa-solid fa-cubes gold-icon"></i>
+                  <div class="visual-badge">DECENTRALIZED TRUST</div>
+                  <div class="glow-point"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Key Features Grid -->
+          <div class="features-section">
+            <h3 class="section-title">區塊鏈重塑供應鏈的三大核心優勢</h3>
+            <div class="features-grid">
+              <div class="feature-card">
+                <div class="icon-wrap"><i class="fa-solid fa-eye"></i></div>
+                <h4>全程透明可追溯</h4>
+                <p>結合 IoT 感測器，將物流的溫度、位置與時間戳即時上鏈，從產地到零售終端透明可查，徹底消除信任黑盒。</p>
+              </div>
+              <div class="feature-card">
+                <div class="icon-wrap"><i class="fa-solid fa-lock"></i></div>
+                <h4>不可篡改性</h4>
+                <p>數據上鏈後透過雜湊值(Hash)前後相連，多個備份節點同步共識，防止單一方面偽造報關單據與交易明細。</p>
+              </div>
+              <div class="feature-card">
+                <div class="icon-wrap"><i class="fa-solid fa-bolt"></i></div>
+                <h4>智慧合約自動執行</h4>
+                <p>預先設定「若物流抵達，則自動結清尾款」等程式化規則，免去繁瑣的人工對帳，解決貿易款項拖欠。</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- PANE 1: Presentation Slide Viewer -->
+        <section class="pane" id="pane-presenter">
+          <div class="section-title-wrapper">
+            <h2 class="section-h2">區塊鏈與供應鏈革新 ｜ 完整簡報導覽</h2>
+            <p class="section-p">結合投影片圖像與結構化大綱，點擊簡報或右側大綱可自由導覽。支援鍵盤左右方向鍵與全螢幕播放。</p>
+          </div>
+          
+          <div class="presenter-container">
+            <!-- Left Side: Large Slide Image Viewer -->
+            <div class="slide-visual-column">
+              <div class="slide-frame">
+                <div class="slide-header-bar">
+                  <div class="window-dots">
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                  </div>
+                  <div class="slide-title-display" id="slide-title-bar">投影片 1 / 10</div>
+                  <button class="fullscreen-btn" id="slide-fullscreen-btn" title="全螢幕播放">
+                    <i class="fa-solid fa-expand"></i>
+                  </button>
+                </div>
+                <div class="slide-image-wrapper">
+                  <img src="slides_images/slide1.png" alt="Slide Image" class="slide-image" id="active-slide-img">
+                  <!-- Loading spinner overlay -->
+                  <div class="slide-loading-overlay" id="slide-loader">
+                    <i class="fa-solid fa-spinner fa-spin"></i>
+                  </div>
+                </div>
+                <div class="slide-controls">
+                  <button class="control-btn" id="prev-slide-btn" disabled>
+                    <i class="fa-solid fa-chevron-left"></i> 上一頁
+                  </button>
+                  
+                  <div class="slide-dots-indicator" id="dots-container">
+                    <!-- Dots generated by JS -->
+                  </div>
+                  
+                  <button class="control-btn" id="next-slide-btn">
+                    下一頁 <i class="fa-solid fa-chevron-right"></i>
+                  </button>
+                </div>
+              </div>
+            </div>
+            
+            <!-- Right Side: Interactive Slide Text -->
+            <div class="slide-info-column">
+              <div class="slide-text-card">
+                <div class="slide-card-header">
+                  <div class="gold-badge" id="slide-badge-num">SLIDE 01</div>
+                  <h3 id="slide-content-title">區塊鏈與供應鏈革新：從「黑盒」到「玻璃盒」</h3>
+                </div>
+                <div class="slide-card-body">
+                  <div class="points-wrapper" id="slide-points-container">
+                    <!-- Points generated by JS -->
+                  </div>
+                </div>
+              </div>
+              
+              <!-- Quick Outline Navigation -->
+              <div class="slide-outline-card">
+                <h4>簡報目錄</h4>
+                <div class="outline-list" id="outline-nav-list">
+                  <!-- Outline links generated by JS -->
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- PANE 2: Trend Dashboard -->
+        <section class="pane" id="pane-trends">
+          <div class="section-title-wrapper">
+            <h2 class="section-h2">區塊鏈供應鏈市場規模與核心效益分析</h2>
+            <p class="section-p">基於全球研究報告 (2024-2030) 之關鍵數據，以動態圖表呈現區塊鏈在物流應用的爆發式成長。</p>
+          </div>
+          
+          <div class="dashboard-grid">
+            <!-- Market Size Chart -->
+            <div class="chart-card">
+              <h3><i class="fa-solid fa-chart-line gold-text"></i> 全球區塊鏈供應鏈市場規模趨勢 (2024-2030)</h3>
+              <div class="chart-container">
+                <canvas id="chart-market-size"></canvas>
+              </div>
+              <p class="chart-footer-note">數據單位：十億美元 ｜ 預計年複合增長率 (CAGR) 高達 48.5%</p>
+            </div>
+            
+            <!-- Benefit Distribution Chart -->
+            <div class="chart-card">
+              <h3><i class="fa-solid fa-chart-pie gold-text"></i> 企業導入區塊鏈之核心驅動效益佔比</h3>
+              <div class="chart-container">
+                <canvas id="chart-benefits"></canvas>
+              </div>
+              <p class="chart-footer-note">效益加權：根據對500家跨國製造與零售企業之調查統計</p>
+            </div>
+            
+            <!-- Live Block Simulation Card (Wide) -->
+            <div class="block-logger-card">
+              <div class="logger-header">
+                <div class="title-wrap">
+                  <i class="fa-solid fa-network-wired gold-text"></i>
+                  <h3>模擬區塊鏈供應鏈即時交易日誌 (Live Ledger)</h3>
+                </div>
+                <span class="ledger-pulsing-node"><span class="pulse-ring"></span> 虛擬主網 (Mainnet Test-Bed)</span>
+              </div>
+              
+              <div class="ledger-table-wrapper">
+                <table class="ledger-table">
+                  <thead>
+                    <tr>
+                      <th>區塊高度</th>
+                      <th>時間戳記</th>
+                      <th>雜湊值 (Hash)</th>
+                      <th>供應鏈事件 / 智慧合約動作</th>
+                      <th>驗證狀態</th>
+                    </tr>
+                  </thead>
+                  <tbody id="block-rows-container">
+                    <!-- Seed/Live blocks will populate here -->
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- PANE 3: Video Hub -->
+        <section class="pane" id="pane-videos">
+          <div class="section-title-wrapper">
+            <h2 class="section-h2">🎬 區塊鏈與供應鏈核心影音研討中心</h2>
+            <p class="section-p">精選三部高畫質區塊鏈與供應鏈實務案例及技術架構影片，點擊卡片即可在此播放或切換。</p>
+          </div>
+          
+          <div class="video-hub-layout">
+            <!-- Active Video Display Card -->
+            <div class="active-video-card">
+              <div class="video-window-header">
+                <div class="window-controls">
+                  <span class="win-dot red"></span>
+                  <span class="win-dot yellow"></span>
+                  <span class="win-dot green"></span>
+                </div>
+                <div class="window-title" id="active-video-heading">播放中：區塊鏈與供應鏈物流的基本原理</div>
+              </div>
+              <div class="video-iframe-wrapper">
+                <iframe id="main-youtube-iframe" src="https://www.youtube.com/embed/5nTPBvQZm-s" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+              </div>
+            </div>
+            
+            <!-- Video Playlist Sidebar -->
+            <div class="video-playlist">
+              <h3>影片研討清單</h3>
+              <div class="playlist-cards-wrapper">
+                
+                <div class="playlist-video-item active" data-embed="https://www.youtube.com/embed/5nTPBvQZm-s" data-title="區塊鏈與供應鏈物流的基本原理">
+                  <div class="thumbnail-placeholder">
+                    <i class="fa-solid fa-circle-play"></i>
+                  </div>
+                  <div class="video-meta-info">
+                    <h4>01 區塊鏈與供應鏈基本原理</h4>
+                    <p>深入淺出分析區塊鏈如何突破資訊孤島</p>
+                  </div>
+                </div>
+
+                <div class="playlist-video-item" data-embed="https://www.youtube.com/embed/RDXwwg3iPPo" data-title="IBM Food Trust：Walmart 芒果溯源案例">
+                  <div class="thumbnail-placeholder">
+                    <i class="fa-solid fa-circle-play"></i>
+                  </div>
+                  <div class="video-meta-info">
+                    <h4>02 Walmart 芒果溯源經典案例</h4>
+                    <p>直擊從6天縮短至2.2秒的精確召回奇蹟</p>
+                  </div>
+                </div>
+
+                <div class="playlist-video-item" data-embed="https://www.youtube.com/embed/K8AvTDdhdog" data-title="智慧物流與綠色供應鏈技術">
+                  <div class="thumbnail-placeholder">
+                    <i class="fa-solid fa-circle-play"></i>
+                  </div>
+                  <div class="video-meta-info">
+                    <h4>03 智慧物流與綠色供應鏈技術</h4>
+                    <p>剖析物聯網+AI+區塊鏈三位一體大未來</p>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- PANE 4: Resource Downloads -->
+        <section class="pane" id="pane-downloads">
+          <div class="section-title-wrapper">
+            <h2 class="section-h2">📂 專案簡報與結構化數據資源下載</h2>
+            <p class="section-p">提供本專題報告之原始 PowerPoint 檔案、結構化文字數據庫(JSON)及相關學術文獻連結。</p>
+          </div>
+          
+          <div class="downloads-grid">
+            <!-- PPTX Download Card -->
+            <div class="download-card">
+              <div class="card-glow-bg"></div>
+              <div class="download-icon-wrap pptx">
+                <i class="fa-solid fa-file-powerpoint"></i>
+              </div>
+              <h3>區塊鏈.pptx 原始簡報</h3>
+              <p>檔案大小：17.6 MB ｜ 包含 10 張完整版「金碧輝煌」高對比風格之教學投影片、動畫與架構圖，適合線下匯報或課堂研討使用。</p>
+              <a href="區塊鏈.pptx" download class="gold-btn btn-primary-gold">
+                <i class="fa-solid fa-download"></i> 下載 PPTX 原始簡報
+              </a>
+            </div>
+            
+            <!-- JSON Download Card -->
+            <div class="download-card">
+              <div class="card-glow-bg"></div>
+              <div class="download-icon-wrap json">
+                <i class="fa-solid fa-file-code"></i>
+              </div>
+              <h3>slides_text.json 簡報資料庫</h3>
+              <p>檔案大小：8.5 KB ｜ 本網頁所使用之結構化投影片文案資料庫，以 JSON 格式完整呈現各投影片標題、要點與圖片位置，便於二次開發。</p>
+              <a href="slides_text.json" download class="gold-btn btn-secondary-gold">
+                <i class="fa-solid fa-download"></i> 下載 JSON 數據庫
+              </a>
+            </div>
+          </div>
+          
+          <!-- External Reference Links -->
+          <div class="references-card">
+            <h3><i class="fa-solid fa-book-bookmark gold-text"></i> 區塊鏈供應鏈領域學術與實務文獻參考</h3>
+            <ul class="references-list">
+              <li>
+                <span class="ref-tag">IBM Case</span>
+                <a href="https://www.ibm.com/blockchain/solutions/food-trust" target="_blank" rel="noopener noreferrer">
+                  IBM Food Trust Consortium - How Retailers Trace Food in Seconds <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </a>
+              </li>
+              <li>
+                <span class="ref-tag">Academic Paper</span>
+                <a href="https://doi.org/10.1016/j.ijpe.2019.07.024" target="_blank" rel="noopener noreferrer">
+                  Blockchain technology in supply chain management: An evaluation framework <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </a>
+              </li>
+              <li>
+                <span class="ref-tag">Industry Report</span>
+                <a href="https://www.gartner.com/en/information-technology/glossary/blockchain-in-supply-chain" target="_blank" rel="noopener noreferrer">
+                  Gartner IT Glossary: Blockchain in Supply Chain Technologies <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </a>
+              </li>
+            </ul>
+          </div>
+        </section>
+        
+      </div>
+    </main>
+
+  </div>
+
+  <script src="index.js"></script>
+</body>
+</html>
